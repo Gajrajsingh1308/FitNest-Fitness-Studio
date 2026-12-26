@@ -2,9 +2,6 @@ FitNest Fitness Studio:
 A responsive dark-themed landing page for FitNest Fitness Studio — Batch 2.0 (Full Body Fitness Batch) built with HTML5 and CSS3.
 
 
-Features
-Fixed Glassmorphism Navbar: Semi-transparent blurred header that switches from desktop links to mobile icons below 600px.
-
 Responsive Hero Section: Program details (Strength Training, Yoga, Cardio, Mobility), pricing, and CTA buttons (Join Now, View Plan) that stack vertically with column-reverse on screens below 800px.
 
 Batch Details Card: Displays batch banner, language (Hinglish), certificate availability, schedule, and total sessions (70+).
